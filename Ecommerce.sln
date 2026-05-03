@@ -1,7 +1,7 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
-VisualStudioVersion = 17.14.36310.24 d17.14
+VisualStudioVersion = 17.14.36310.24
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Authentication", "Authentication\Authentication.csproj", "{FAC5A869-EFCE-4935-96CB-1DA6B2518BAD}"
 EndProject
@@ -10,6 +10,8 @@ EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Order", "Order\Order.csproj", "{58446815-614A-4AA4-B789-BAA279198A08}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Payment", "Payment\Payment.csproj", "{44C3F8F9-2999-4B33-A200-99E8F0BDE004}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ApiGateway", "ApiGateway\ApiGateway.csproj", "{CF4EF14C-D7B0-4C45-9AA4-4D7B2EAB8A47}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -33,6 +35,10 @@ Global
 		{44C3F8F9-2999-4B33-A200-99E8F0BDE004}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{44C3F8F9-2999-4B33-A200-99E8F0BDE004}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{44C3F8F9-2999-4B33-A200-99E8F0BDE004}.Release|Any CPU.Build.0 = Release|Any CPU
+		{CF4EF14C-D7B0-4C45-9AA4-4D7B2EAB8A47}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CF4EF14C-D7B0-4C45-9AA4-4D7B2EAB8A47}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CF4EF14C-D7B0-4C45-9AA4-4D7B2EAB8A47}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CF4EF14C-D7B0-4C45-9AA4-4D7B2EAB8A47}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
