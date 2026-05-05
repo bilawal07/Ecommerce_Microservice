@@ -1,0 +1,82 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Authentication",
+      "type": "coreclr",
+      "request": "launch",
+      "preLaunchTask": "build-authentication",
+      "program": "${workspaceFolder}/Authentication/bin/Debug/net8.0/Authentication.dll",
+      "args": [],
+      "cwd": "${workspaceFolder}/Authentication",
+      "stopAtEntry": false,
+      "env": {
+        "ASPNETCORE_ENVIRONMENT": "Development",
+        "ASPNETCORE_URLS": "http://localhost:5252"
+      }
+    },
+    {
+      "name": "Product",
+      "type": "coreclr",
+      "request": "launch",
+      "preLaunchTask": "build-product",
+      "program": "${workspaceFolder}/Product/bin/Debug/net8.0/Product.dll",
+      "args": [],
+      "cwd": "${workspaceFolder}/Product",
+      "stopAtEntry": false,
+      "env": {
+        "ASPNETCORE_ENVIRONMENT": "Development",
+        "ASPNETCORE_URLS": "http://localhost:5077"
+      }
+    },
+    {
+      "name": "Order",
+      "type": "coreclr",
+      "request": "launch",
+      "preLaunchTask": "build-order",
+      "program": "${workspaceFolder}/Order/bin/Debug/net8.0/Order.dll",
+      "args": [],
+      "cwd": "${workspaceFolder}/Order",
+      "stopAtEntry": false,
+      "env": {
+        "ASPNETCORE_ENVIRONMENT": "Development",
+        "ASPNETCORE_URLS": "http://localhost:5161"
+      }
+    },
+    {
+      "name": "Payment",
+      "type": "coreclr",
+      "request": "launch",
+      "preLaunchTask": "build-payment",
+      "program": "${workspaceFolder}/Payment/bin/Debug/net8.0/Payment.dll",
+      "args": [],
+      "cwd": "${workspaceFolder}/Payment",
+      "stopAtEntry": false,
+      "env": {
+        "ASPNETCORE_ENVIRONMENT": "Development",
+        "ASPNETCORE_URLS": "http://localhost:5236"
+      }
+    },
+    {
+      "name": "Gateway",
+      "type": "coreclr",
+      "request": "launch",
+      "preLaunchTask": "build-gateway",
+      "program": "${workspaceFolder}/Gateway/bin/Debug/net8.0/Gateway.dll",
+      "args": [],
+      "cwd": "${workspaceFolder}/Gateway",
+      "stopAtEntry": false,
+      "env": {
+        "ASPNETCORE_ENVIRONMENT": "Development",
+        "ASPNETCORE_URLS": "http://localhost:5255"
+      }
+    }
+  ],
+  "compounds": [
+    {
+      "name": "All Microservices",
+      "configurations": [ "Authentication", "Product", "Order", "Payment", "Gateway" ],
+      "stopAll": true
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+version: '3.4'
+
+networks:
+  ecommerce-backend:
+
+services:
+  apigateway:
+    container_name: ecommerce-api-gateway
+    image: ${DOCKER_REGISTRY-}apigateway
+    build:
+      context: .
+      dockerfile: ApiGateway/Dockerfile
+    depends_on:
+      - authentication
+      - product
+      - order
+      - payment
+    networks:
+      - ecommerce-backend
+
+  authentication:
+    container_name: ecommerce-authentication
+    image: ${DOCKER_REGISTRY-}authentication
+    build:
+      context: .
+      dockerfile: Authentication/Dockerfile
+    networks:
+      - ecommerce-backend
+
+  product:
+    container_name: ecommerce-product
+    image: ${DOCKER_REGISTRY-}product
+    build:
+      context: .
+      dockerfile: Product/Dockerfile
+    networks:
+      - ecommerce-backend
+
+  order:
+    container_name: ecommerce-order
+    image: ${DOCKER_REGISTRY-}order
+    build:
+      context: .
+      dockerfile: Order/Dockerfile
+    networks:
+      - ecommerce-backend
+
+  payment:
+    container_name: ecommerce-payment
+    image: ${DOCKER_REGISTRY-}payment
+    build:
+      context: .
+      dockerfile: Payment/Dockerfile
+    networks:
+      - ecommerce-backend

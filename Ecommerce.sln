@@ -13,6 +13,10 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Payment", "Payment\Payment.
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ApiGateway", "ApiGateway\ApiGateway.csproj", "{CF4EF14C-D7B0-4C45-9AA4-4D7B2EAB8A47}"
 EndProject
+Project("{E53339B2-1760-4266-BCC7-CA923CBCF16C}") = "docker-compose", "docker-compose.dcproj", "{12345678-1234-1234-1234-123456789ABC}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Microservices", "Microservices", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -39,9 +43,19 @@ Global
 		{CF4EF14C-D7B0-4C45-9AA4-4D7B2EAB8A47}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{CF4EF14C-D7B0-4C45-9AA4-4D7B2EAB8A47}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{CF4EF14C-D7B0-4C45-9AA4-4D7B2EAB8A47}.Release|Any CPU.Build.0 = Release|Any CPU
+		{12345678-1234-1234-1234-123456789ABC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{12345678-1234-1234-1234-123456789ABC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{12345678-1234-1234-1234-123456789ABC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{12345678-1234-1234-1234-123456789ABC}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{FAC5A869-EFCE-4935-96CB-1DA6B2518BAD} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{AF0553CF-9168-4FA1-AFEF-B478BD55E6A4} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{58446815-614A-4AA4-B789-BAA279198A08} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{44C3F8F9-2999-4B33-A200-99E8F0BDE004} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
 		SolutionGuid = {6AAB4B6B-8869-497C-BC73-6752E748D918}

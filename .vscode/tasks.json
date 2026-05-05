@@ -1,0 +1,45 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "build-authentication",
+      "command": "dotnet",
+      "type": "process",
+      "args": [ "build", "${workspaceFolder}/Authentication/Authentication.csproj", "--configuration", "Debug" ],
+      "problemMatcher": "$msCompile",
+      "group": "build"
+    },
+    {
+      "label": "build-product",
+      "command": "dotnet",
+      "type": "process",
+      "args": [ "build", "${workspaceFolder}/Product/Product.csproj", "--configuration", "Debug" ],
+      "problemMatcher": "$msCompile",
+      "group": "build"
+    },
+    {
+      "label": "build-order",
+      "command": "dotnet",
+      "type": "process",
+      "args": [ "build", "${workspaceFolder}/Order/Order.csproj", "--configuration", "Debug" ],
+      "problemMatcher": "$msCompile",
+      "group": "build"
+    },
+    {
+      "label": "build-payment",
+      "command": "dotnet",
+      "type": "process",
+      "args": [ "build", "${workspaceFolder}/Payment/Payment.csproj", "--configuration", "Debug" ],
+      "problemMatcher": "$msCompile",
+      "group": "build"
+    },
+    {
+      "label": "build-gateway",
+      "command": "dotnet",
+      "type": "process",
+      "args": [ "build", "${workspaceFolder}/Gateway/Gateway.csproj", "--configuration", "Debug" ],
+      "problemMatcher": "$msCompile",
+      "group": "build"
+    }
+  ]
+}
